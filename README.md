@@ -1,2 +1,2 @@
-# VIBRA.TN
+tej.shop
 Choose your vibe
